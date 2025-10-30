@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luxury Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <header class="card-header">
+        <h1> Simple Calculator</h1>
+        
+      </header>
+
+      <div class="display-wrap">
+        <div id="history" class="history"></div>
+        <input id="display" class="display" type="text" readonly placeholder="0" />
+      </div>
+
+      <div class="btn-grid" id="buttons">
+        <button class="btn" data-action="clear">C</button>
+        <button class="btn" data-action="del">⌫</button>
+        <button class="btn" data-value="%">%</button>
+        <button class="btn" data-value="/">÷</button>
+
+        <button class="btn" data-value="7">7</button>
+        <button class="btn" data-value="8">8</button>
+        <button class="btn" data-value="9">9</button>
+        <button class="btn" data-value="*">×</button>
+
+        <button class="btn" data-value="4">4</button>
+        <button class="btn" data-value="5">5</button>
+        <button class="btn" data-value="6">6</button>
+        <button class="btn" data-value="-">−</button>
+
+        <button class="btn" data-value="1">1</button>
+        <button class="btn" data-value="2">2</button>
+        <button class="btn" data-value="3">3</button>
+        <button class="btn" data-value="+">+</button>
+
+        <button class="btn" data-value="0">0</button>
+        <button class="btn" data-value=".">.</button>
+        <button class="btn" data-action="equals">=</button>
+        <button class="btn theme-toggle" id="theme-toggle" title="Toggle theme">🌓</button>
+      </div>
+
+      <footer class="credit">Made for College Project</footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
